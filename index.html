@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quote Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>✨ Random Quote Generator</h1>
+
+        <div class="quote-box">
+            <p id="quote">Click the button to get a quote!</p>
+            <h3 id="author"></h3>
+        </div>
+
+        <button onclick="getQuote()">New Quote</button>
+
+        <h2>Quote History</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Quote</th>
+                    <th>Author</th>
+                </tr>
+            </thead>
+            <tbody id="history">
+            </tbody>
+        </table>
+
+        <p id="error"></p>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
